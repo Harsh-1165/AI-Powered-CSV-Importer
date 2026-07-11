@@ -1,4 +1,4 @@
-# CSV Field Extractor - Top 1% Assessment Solution
+# CSV Field Extractor
 
 An enterprise-grade AI-powered CSV field extraction and schema mapping application built with Next.js 16, React 19, and OpenAI GPT-4o.
 
