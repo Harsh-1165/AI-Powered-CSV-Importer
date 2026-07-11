@@ -184,7 +184,7 @@ public/
 └── sample-leads.csv            # Example data file
 ```
 
-## Key Differentiators (Top 1% Quality)
+## Key Differentiators
 
 ✅ **Professional UI**: Enterprise-grade modal design matching GrowEasy/Salesforce standards  
 ✅ **Real AI Integration**: OpenAI GPT-4o with confidence scoring  
