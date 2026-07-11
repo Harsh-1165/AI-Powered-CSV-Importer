@@ -1,4 +1,4 @@
-# CSV Field Extractor - Top 1% Assessment Submission
+# CSV Field Extractor
 
 ## Executive Summary
 
